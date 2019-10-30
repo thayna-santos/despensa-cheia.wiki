@@ -51,6 +51,6 @@ Funções
 - Doação
 
 Lembrete em função do prazo de validade
-1° Aviso 1/2 dias
-2° Aviso 1/4 dias
-3° Aviso 1/6 dias
+- 1° Aviso 1/2 dias
+- 2° Aviso 1/4 dias
+- 3° Aviso 1/6 dias
