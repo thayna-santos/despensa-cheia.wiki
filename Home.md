@@ -10,12 +10,12 @@ Usuário
 - Conectar
 - Sair
 
-Ação
+Ação de Produto
 - Inclusão
 - Edição
 - Exclusão
 
-Alimento
+Produto
 - Nome
 - Data de Fabricação
 - Prazo de Validade Padrão (?)
@@ -39,9 +39,9 @@ Categoria
 - Queijos
 - Não perecíveis
 
-Status
+Status c/ lembrete
 - Verde (Dentro da Validade)
-- Amarelo (Próximo Expirar)
+- Amarelo (Próximo de Expirar)
 - Vermelho (Expirou)
 
 Funções
